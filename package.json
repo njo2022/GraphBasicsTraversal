@@ -1,0 +1,28 @@
+{
+  "name": "checkpoint-graph-basics-traversal",
+  "version": "1.0.0",
+  "description": "Implémentation d'une structure de graphe en JavaScript avec algorithmes de parcours DFS et BFS",
+  "main": "graph.js",
+  "scripts": {
+    "test": "node test.js",
+    "exemple": "node exemple.js",
+    "demo": "node demo_visuelle.js",
+    "start": "node exemple.js"
+  },
+  "keywords": [
+    "graph",
+    "graphe",
+    "dfs",
+    "bfs",
+    "data-structures",
+    "algorithms",
+    "traversal",
+    "javascript",
+    "checkpoint"
+  ],
+  "author": "Étudiant Checkpoint",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
